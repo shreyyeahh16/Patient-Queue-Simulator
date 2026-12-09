@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Patient Queue Management Simulator",
+  "description": "Clinical-grade hospital triage queue simulator implementing Patient inheritance, polymorphism, priority queueing, and exception handling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
